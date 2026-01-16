@@ -1,0 +1,163 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.footer {
+    border-top: 1px solid #dee2e6;
+}
+
+.card {
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.card-header {
+    border-radius: 10px 10px 0 0 !important;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+    border-color: #0a58ca;
+}
+
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.alert {
+    border-radius: 8px;
+}
+
+/* เพิ่มสไตล์สำหรับกลุ่ม */
+.badge {
+    font-weight: 500;
+    padding: 0.35em 0.65em;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(13, 110, 253, 0.05);
+}
+
+.card {
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+.list-group-item {
+    border-left: none;
+    border-right: none;
+}
+
+.list-group-item:first-child {
+    border-top: none;
+}
+
+.list-group-item:last-child {
+    border-bottom: none;
+}
+
+/* Permission specific styles */
+.permission-category {
+    border-left: 4px solid #0d6efd;
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.permission-item {
+    transition: all 0.2s;
+}
+
+.permission-item:hover {
+    background-color: #f8f9fa;
+    transform: translateX(5px);
+}
+
+.operation-badge {
+    font-size: 0.75rem;
+    padding: 0.25em 0.5em;
+}
+
+.checkbox-group {
+    max-height: 300px;
+    overflow-y: auto;
+    border: 1px solid #dee2e6;
+    border-radius: 0.375rem;
+    padding: 1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .permission-category {
+        margin-bottom: 1rem;
+    }
+}
+
+/* Activity Logs Styles */
+.activity-log-row {
+    transition: all 0.2s;
+    border-left: 4px solid transparent;
+}
+
+.activity-log-row:hover {
+    background-color: #f8f9fa;
+    border-left-color: #0d6efd;
+}
+
+.log-badge {
+    font-size: 0.75rem;
+    padding: 0.25em 0.5em;
+}
+
+.log-details {
+    max-height: 150px;
+    overflow-y: auto;
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 0.375rem;
+    padding: 0.75rem;
+    font-family: 'Courier New', monospace;
+    font-size: 0.875rem;
+}
+
+.ip-address {
+    font-family: 'Courier New', monospace;
+    font-size: 0.875rem;
+    background-color: #f8f9fa;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+}
+
+/* Stats Cards */
+.stat-card {
+    transition: transform 0.2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+}
+
+/* Modal styles */
+.modal-backdrop {
+    opacity: 0.5;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .activity-log-row {
+        font-size: 0.875rem;
+    }
+    
+    .log-badge {
+        font-size: 0.7rem;
+    }
+}
